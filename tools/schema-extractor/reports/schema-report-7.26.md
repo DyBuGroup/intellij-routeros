@@ -2,22 +2,22 @@
 
 | Item | Count |
 |------|-------|
-| Directories | 507 |
+| Directories | 508 |
 | Settings directories | 124 |
-| Commands | 485 |
-| Arguments (settable) | 6538 |
-| Arguments (read-only) | 4746 |
-| Types not understood | 270 |
+| Commands | 488 |
+| Arguments (settable) | 6560 |
+| Arguments (read-only) | 4781 |
+| Types not understood | 272 |
 
 ## Diff against previous schema (7.26)
 
-Added: none
+Added: app/check-update, container/check-update, interface/ethernet/switch/qos/reset-counters, interface/macsec/reset-counters, interface/wifi/meshpoint-paths, routing/bgp/evpn/esi
 
-Removed: none
+Removed: iot/lora/send, tr069-client/reset-tr069-config
 
 ## Type strings not understood (top 50)
 
-- `object` × 232
+- `object` × 234
 - `range` × 24
 - `meter` × 3
 - `pic` × 3
